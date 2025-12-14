@@ -1,0 +1,1061 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #0f0f10;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.contenedor {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.cabecera {
+  position: sticky;
+  top: 0;
+  background-color: #181a1b;
+  border-bottom: 1px solid #333;
+  padding: 5px 0; 
+  line-height: 0.5; 
+}
+
+.cabecera-contenido {
+  text-align: center;
+  display: flex;
+  flex-direction: column;   
+  align-items: center;
+}
+
+.cabecera h1 {
+  font-size: 1.5em;
+  letter-spacing: 1px;
+  margin-bottom: 6px;
+}
+
+/* logo */
+.logo {
+  display: block;
+  margin: 0 auto 10px;        
+  height: 80px;
+  width: auto;
+}
+
+/* menu */
+.menu {
+  text-align: center;       
+  display: none;              
+  margin-bottom: 6px;
+}
+
+.menu.show {
+  display: block;             
+}
+
+.menu a {
+  color: #ccc;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+.menu a:hover {
+  color: #f9d71c;
+}
+
+/* boton menu */
+.menu-desplegable {
+  font-size: 28px;
+  color: #f9d71c;
+  position: absolute;   /* pa que se este quieto*/
+  top: 15px;            
+  left: 15px;           
+  cursor: pointer;
+}
+
+.principal {
+  background-color: #181a1b;
+  margin-top: 20px;
+  padding: 40px 20px;
+  border-radius: 10px;
+}
+
+.principal h2 {
+  font-size: 1.8em;
+  margin-bottom: 10px;
+}
+
+.principal p {
+  color: #9aa0a6;
+  margin-bottom: 15px;
+}
+
+/* botones */
+.boton {
+  background-color: #14684B;
+  color: #ffffff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.boton:hover {
+  background-color: #0e4d36;
+}
+
+/* pie */
+.pie {
+  border-top: 1px solid #333;
+  color: #9aa0a6;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 40px;
+}
+
+.bloque {
+  padding: 32px 0;
+}
+
+/*  lista productos */
+.lista-productos {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+  padding: 20px 0;
+}
+
+.producto {
+  display: inline-block;      
+  width: 220px;               
+  margin: 5px;                
+  background-color: #181a1b;
+  border: 1px solid #333;
+  border-radius: 10px;
+  padding: 12px;
+  text-align: center;
+  vertical-align: top;
+}
+
+.producto img {
+  display: block;
+  width: 100%;
+  height: 200px;       
+  object-fit: contain; /* no recorta la foto  */
+  background-color: #181a1b;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.producto h3 {
+  font-size: 1.1em;
+  margin-bottom: 6px;
+}
+
+.producto p {
+  color: #dfe6eb;
+  margin-bottom: 10px;
+}
+
+.boton-carrito {
+  position: absolute;
+  right: 15px;
+  top: 10px;
+  font-size: 24px;
+  color: #f9d71c;
+  cursor: pointer;
+}
+
+.introduccion-servicios {
+  font-family: 'Montserrat', sans-serif;
+  color: #f9d71c;               
+  text-align: center;
+  font-weight: 500;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 15px auto 40px;
+  letter-spacing: 0.3px;
+  background-color: #181a1b;    
+  padding: 20px 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 12px rgba(249, 215, 28, 0.15);
+}
+
+header a {
+  font-family: 'Montserrat', sans-serif; 
+  font-weight: 600;
+  font-size: 16px;
+  color: #f1f1f1;
+  text-decoration: none;
+  margin-right: 20px;
+  transition: 0.3s ease;
+}
+
+header a:hover {
+  color: #ffd700; 
+}
+
+/* pagina contacto */
+
+.pagina-contacto h2 {
+  margin-bottom: 12px;
+}
+
+.intro-contacto {
+  max-width: 800px;
+  margin: 0 auto 24px auto;
+  text-align: center;
+}
+
+/* tarjetas  */
+
+.contacto-profesionales {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  justify-content: center;
+  margin: 40px auto;
+  max-width: 1100px;
+}
+
+/*  estilo tarjetas  */
+.tarjeta-profesional {
+  background-color: #111;                      
+  border-radius: 12px;                     
+  padding: 24px 28px;                          
+  width: 100%;
+  max-width: 480px;                            
+}
+
+.tarjeta-profesional h3 {
+  color: #ffd700;                              
+  margin-bottom: 12px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* bloque formulario */
+
+.contacto-formulario-bloque {
+  background-color: #111;
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 8px;
+}
+
+.contacto-formulario-bloque h3 {
+  margin-bottom: 8px;
+}
+
+.contacto-formulario-bloque p {
+  margin-bottom: 16px;
+}
+
+/* formulario */
+
+.contacto-formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.campo-formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.campo-formulario label {
+  font-size: 14px;
+}
+
+.campo-formulario input,
+.campo-formulario select,
+.campo-formulario textarea {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #333;
+  background-color: #000;
+  color: #fff;
+}
+
+/* botón enviar */
+
+.boton-contacto {
+  margin-top: 8px;
+  background-color: #0c6130;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.boton-contacto:hover {
+  background-color: #0f7a3c;
+}
+
+/* letras informacion */
+.contacto-formulario-bloque h3 {
+  color: #ffd700;
+  font-weight: 900;
+}
+
+/* carrito */
+
+.carrito-contenedor {
+  max-width: 900px;
+  margin: 40px auto;
+}
+
+.carrito-contenedor h2 {
+  margin-bottom: 20px;
+}
+
+/*tabla */
+.tabla-urbanfit {
+  width: 100%;
+  border-collapse: collapse;
+  background: #111;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* cabecera */
+.tabla-urbanfit th {
+  color: #ffcc00; 
+  padding: 12px 16px;
+  font-size: 18px;
+  text-align: left;
+  border-bottom: 2px solid #333;
+}
+
+/* celdas */
+.tabla-urbanfit td {
+  padding: 10px 16px;
+  border-bottom: 1px solid #222;
+}
+
+/* cursor filas*/
+.tabla-urbanfit tr:hover {
+  background-color: #1a1a1a;
+}
+
+/*  carrito vacío */
+.carrito-vacio {
+  margin-top: 10px;
+}
+
+/* total  */
+.total-general {
+  margin-top: 15px;
+  font-size: 18px;
+}
+
+.total-general strong {
+  color: #ffcc00;
+}
+
+/*  vaciar carrito */
+.enlace-vaciar {
+  display: inline-block;
+  margin-top: 8px;
+  color: #ff4444;
+  text-decoration: none;
+}
+
+.enlace-vaciar:hover {
+  text-decoration: underline;
+}
+
+/*  eliminar producto */
+.eliminar-item {
+  color: #ff4444;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.eliminar-item:hover {
+  color: red;
+}
+
+.carrito-contenedor {
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+.carrito-tabla {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* formulario login y registro */
+
+.formulario-urbanfit {
+    max-width: 900px;
+    margin: 60px auto;
+    background: #111;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(255, 215, 0, 0.15);
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.formulario-urbanfit h2 {
+    color: #ffd700;
+    margin-bottom: 18px;
+    font-size: 24px;
+}
+
+.formulario-urbanfit label {
+    display: block;
+    text-align: left;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #ccc;
+}
+
+.formulario-urbanfit input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 16px;
+    border-radius: 6px;
+    border: 1px solid #333;
+    background: #000;
+    color: #fff;
+}
+
+.formulario-urbanfit input:focus {
+    outline: none;
+    border-color: #ffd700;
+}
+
+.formulario-urbanfit button {
+    width: 100%;
+    padding: 10px;
+    background: #14684B;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.formulario-urbanfit button:hover {
+    background: #0e4d36;
+}
+
+.formulario-urbanfit a {
+    color: #ffd700;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.formulario-urbanfit a:hover {
+    text-decoration: underline;
+}
+
+
+/* estilos admin */
+
+.admin-container {
+    max-width: 1100px;
+    margin: 30px auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+
+.admin-container h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #222;
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.admin-table th {
+    background: #333;
+    color: #fff;
+    padding: 10px;
+    text-align: left;
+}
+
+.admin-table td {
+    padding: 8px 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.admin-table tr:hover {
+    background: #f5f5f5;
+}
+
+/* estado */
+.admin-select {
+    padding: 5px 8px;
+    border-radius: 5px;
+    border: 1px solid #888;
+    background: #fff;
+    font-size: 14px;
+}
+
+/* guardar */
+.admin-btn {
+    padding: 5px 10px;
+    margin-left: 5px;
+    background: #0a74ff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.admin-btn:hover {
+    background: #0056c7;
+}
+
+/*ver detalles y enlaces */
+.admin-link {
+    color: #0056c7;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.admin-link:hover {
+    text-decoration: underline;
+}
+
+.admin-table, 
+.admin-table td, 
+.admin-table th {
+    color: #111;  
+}
+
+/*cabecera tabla */
+.admin-table th {
+    background-color: #ffd700 !important; 
+}
+
+/*enlaces panel*/
+
+.admin-nav {
+    margin: 10px 0 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* estilo enlaces  */
+.admin-nav a {
+    color: #14684B;              
+    text-decoration: none;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 6px;
+    border: 2px solid #14684B;
+    font-size: 14px;
+    transition: all 0.2s ease-in-out;
+}
+
+.admin-nav a:hover {
+    background-color: #14684B;
+    color: #ffffff;
+}
+
+.admin-nav a.activo {
+    background-color: #14684B;
+    color: #ffffff;
+}
+
+/*mis pedidos */
+
+.pagina-pedidos {
+  max-width: 900px;
+  margin: 40px auto;
+}
+
+.pagina-pedidos h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.pagina-pedidos .saludo {
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+/* caja de info (mensajes, totales, etc.) */
+.caja-info {
+  background-color: #181a1b;
+  padding: 16px 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #333;
+}
+
+/* reutilizamos la tabla oscura tipo carrito */
+.pagina-pedidos .tabla-urbanfit {
+  margin-top: 10px;
+}
+
+/* botón "ver detalles" dentro de la tabla */
+.boton-detalle {
+  display: inline-block;
+  background-color: #14684B;
+  color: #fff;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.boton-detalle:hover {
+  background-color: #0e4d36;
+}
+
+/* estado con colorcito dentro de la tabla */
+.estado {
+  font-weight: bold;
+  padding: 4px 8px;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+.estado.pendiente {
+  background-color: rgba(255, 204, 0, 0.15);
+  color: #ffcc00;
+}
+
+.estado.enviado {
+  background-color: rgba(76, 175, 80, 0.15);
+  color: #4caf50;
+}
+
+.estado.cancelado {
+  background-color: rgba(244, 67, 54, 0.15);
+  color: #ff5252;
+}
+
+/*pedidosm */
+
+.pagina-pedido-detalle {
+  max-width: 900px;
+  margin: 40px auto;
+}
+
+.pagina-pedido-detalle h1 {
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+.pagina-pedido-detalle h2 {
+  font-size: 20px;
+  margin: 25px 0 10px;
+}
+
+.pagina-pedido-detalle .caja-info p {
+  margin-bottom: 6px;
+}
+
+/*tabla productos*/
+.pagina-pedido-detalle .tabla-urbanfit {
+  margin-top: 10px;
+}
+.boton-volver {
+  display: inline-block;
+  margin-top: 20px;
+  background-color: #14684B;
+  color: #fff;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.boton-volver:hover {
+  background-color: #0e4d36;
+}
+
+/*responsive*/
+@media (max-width: 600px) {
+  .pagina-pedidos,
+  .pagina-pedido-detalle {
+    width: 95%;
+    margin: 20px auto;
+  }
+
+  .tabla-urbanfit th,
+  .tabla-urbanfit td {
+    font-size: 14px;
+    padding: 8px;
+  }
+}
+
+.boton-volver-inicio {
+    display: inline-block;
+    background-color: #14684B;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s ease;
+}
+
+.boton-volver-inicio:hover {
+    background-color: #0e4d36;
+}
+
+.barra-usuario {
+  margin-top: 4px;
+}
+
+.barra-usuario .auth {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  justify-content: flex-start; 
+  font-size: 14px;
+}
+
+.barra-usuario .auth span {
+  color: #ffd700;                
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+}
+
+.barra-usuario .auth a {
+  color: #ffd700;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.barra-usuario .auth a:hover {
+  text-decoration: underline;
+}
+
+
+
+@media (min-width: 768px) {
+
+  .menu-desplegable {
+    display: none;
+  }
+
+  .cabecera-contenido {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .menu {
+    display: flex !important;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 10px;
+  }
+
+  .menu a {
+    font-size: 16px;
+  }
+}
+
+/*pago y envio*/
+
+.carrito-contenedor h3 {
+    color: #ffd700;
+    font-family: 'Montserrat', sans-serif;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+/*formulario*/
+.carrito-contenedor form {
+    background: #111;
+    padding: 18px 20px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.carrito-contenedor form label {
+    display: block;
+    font-size: 14px;
+    color: #ffd700;
+    margin-bottom: 6px;
+    margin-top: 10px;
+}
+
+.carrito-contenedor form .input-urbanfit {
+    width: 100%;
+    padding: 8px 10px;
+    background: #222;
+    border: 1px solid #444;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 14px;
+}
+
+.carrito-contenedor form .input-urbanfit:focus {
+    outline: none;
+    border-color: #ffd700;
+}
+
+/*confirmar */
+.carrito-contenedor form .boton-ir-pagar {
+    width: 100%;
+    margin-top: 20px !important;
+    background: #0d8136;
+    border: none;
+    padding: 10px 0;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.checkout-error {
+    margin: 5px 0 0 0;
+    color: #ff4d4d; 
+    font-size: 14px;
+    font-weight: 500;
+}
+
+
+.acciones-botones {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.boton-rojo {
+    background: #d9534f;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s ease;
+}
+
+.boton-rojo:hover {
+    background: #c9302c;
+}
+
+.inactivo {
+    opacity: 0.5;
+}
+
+/*botones mis clientes*/
+.acciones-botones {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+/*dar baja cliente*/
+.boton-rojo {
+    background: #c0392b;
+    padding: 8px 14px;
+    color: white !important;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.2s;
+}
+.boton-rojo:hover {
+    background: #e74c3c;
+}
+
+/*ver notas clientes*/
+.boton-notas {
+    background: #444 !important;
+}
+
+/*estado*/
+.estado-activo {
+    color: #2ecc71;
+    font-weight: bold;
+}
+.estado-inactivo {
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+/*mensajes*/
+.mensaje-ok,
+.mensaje-baja,
+.mensaje-error {
+    padding: 12px;
+    margin-bottom: 15px;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 6px;
+}
+
+.mensaje-ok { background: #28a745; color: white; }
+.mensaje-baja { background: #e74c3c; color: white; }
+.mensaje-error { background: #c0392b; color: white; }
+
+/*titulo notas*/
+.notas-titulo {
+    font-size: 28px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 5px;
+}
+
+/*correo cliente*/
+.notas-email {
+    font-size: 15px;
+    color: #bbbbbb;
+    margin-bottom: 20px;
+    display: inline-block;
+}
+
+/*historial notas*/
+.notas-historial-titulo {
+    font-size: 20px;
+    font-weight: 600;
+    color: #ffffff;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.notas-historial-vacio {
+    color: #cccccc;
+    font-size: 15px;
+    font-style: italic;
+}
+
+/*botones notas*/
+.boton-notas-verde {
+    background: #0f8a62;
+    color: white !important;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.2s;
+}
+
+.boton-notas-verde:hover {
+    background: #12a774;
+}
+
+.boton-notas-gris {
+    background: #555555;
+    color: white !important;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.2s;
+}
+
+.boton-notas-gris:hover {
+    background: #777777;
+}
+
+
+/*pagina notas y botones*/
+.email-notas {
+    margin-bottom: 15px; 
+    display: block;
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+.botones-notas {
+    display: flex;
+    gap: 15px; 
+    margin-bottom: 25px; 
+}
+
+.boton {
+    padding: 10px 18px;
+    text-decoration: none;
+    color: black;
+    background: #ffd700;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.boton-secundario {
+    background-color: #444;
+    color:white;
+}
+
+
+.boton-contacto {
+    color: black ;      
+    font-weight: bold;
+}
+
+
+/*mis notas */
+
+.titulo-notas {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 28px;
+    color: white;
+}
+
+.contenedor-notas {
+    width: 80%;
+    max-width: 900px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.nota-card {
+    background: #111;
+    padding: 15px 20px;
+    border-radius: 10px;
+    border-left: 4px solid #4caf50; 
+}
+
+.nota-profesional {
+    margin: 0 0 8px;
+    font-size: 16px;
+    color: #4caf50;
+}
+
+.nota-texto {
+    margin: 0 0 5px;
+    color: #fff;
+}
+
+.nota-fecha {
+    font-size: 12px;
+    color: #aaa;
+    text-align: right;
+}
+
+.nota-vacia {
+    text-align: center;
+    color: #bbb;
+    font-size: 16px;
+}
